@@ -18,7 +18,7 @@ Professor: Not specified
   
 
 
-Resources  
+### Resources  
   
 ---  
   
@@ -39,7 +39,7 @@ Resources
   
 
 
-Key Points  
+### Key Points  
   
 ---  
   
@@ -102,7 +102,7 @@ Key Points
   
 
 
-Check your understanding  
+### Check your understanding  
   
 ---  
   
@@ -128,7 +128,7 @@ Check your understanding
   
 
 
-Summary of Notes  
+### Summary of Notes  
   
 ---  
   
