@@ -41,7 +41,7 @@ Professor: Not specified
   
 ---  
   
-*  **Supervised machine learning** \- A model trained to predict unlabelled date by combining labeled examples
+*  **Supervised machine learning** \- A model trained to predict unlabelled data by combining labeled examples
 
 *  **Label** \- the **y** variable in linear regression (price, type, meaning etc.), the thing we are predicting
 
