@@ -18,3 +18,9 @@
    * In this section we cover the importance of validation, a 3rd partition in a dataset
 * [Representation](https://github.com/AntonioErdeljac/Google-Machine-Learning-Course-Notes/wiki/8.-Representation)
    * In this section we discuss qualities of features, learn about feature engineering and mapping values to useful features
+* [Feature Crosses](https://github.com/AntonioErdeljac/Google-Machine-Learning-Course-Notes/wiki/9.-Feature-Crosses)
+   * In this section we look into feature crosses, a synthetic feature used to improve model's learning & encode non-linear data into useful features
+* [Regularization: Simplicity](https://github.com/AntonioErdeljac/Google-Machine-Learning-Course-Notes/wiki/10.-Regularization:-Simplicity)
+   * In this section we look into ways of penalizing the model for being too complex using L2 regularization
+* [Logistic Regression](https://github.com/AntonioErdeljac/Google-Machine-Learning-Course-Notes/wiki/11.-Logistic-Regression)
+   * In this section we look into Logistic Regression to calculate probabilty, and dive deeper into it's loss function
